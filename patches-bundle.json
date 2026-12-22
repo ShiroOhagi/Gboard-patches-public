@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-21T22:40:32+00:00",
-  "description": "Gboard Shiro Custom Ver Shiro-v5.1.0. Unmodified Gboard 18.8.3.1022711984-release-arm64-v8a only. 46 official patches and 8 Shiro patches (54 total). Offline patch execution verified against the original APK. Device acceptance pending. Previous releases retained for rollback.",
-  "download_url": "https://github.com/ShiroOhagi/Gboard-patches-public/releases/download/gboard-shiro-v5.1.0-18.8.3-54p/Gboard-Shiro-v5.1.0-18.8.3-54P.mpp",
+  "created_at": "2026-12-22T07:53:49+00:00",
+  "description": "Gboard Shiro Custom Ver Shiro-v5.1.1. Unmodified Gboard 18.8.3.1022711984-release-arm64-v8a only. 46 official patches and 8 Shiro patches (54 total). Android DEX and Morphe patcher 2.9.1 loader verified, with offline execution against the original APK. Device acceptance pending. Previous releases retained for rollback.",
+  "download_url": "https://github.com/ShiroOhagi/Gboard-patches-public/releases/download/gboard-shiro-v5.1.1-18.8.3-54p/Gboard-Shiro-v5.1.1-18.8.3-54P.mpp",
   "signature_download_url": "",
-  "version": "Shiro-v5.1.0"
+  "version": "Shiro-v5.1.1"
 }
